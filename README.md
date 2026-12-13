@@ -9,7 +9,8 @@
   <a href="#usage">Usage</a> ·
   <a href="src/EmojiPicker.php">PHP API</a> ·
   <a href="https://github.com/SurfacePHP/surface/blob/main/docs/plugins.md">Plugin guide</a> ·
-  <a href="LICENSE">MIT</a>
+  <a href="LICENSE">MIT</a> ·
+  <a href="#sponsors">Sponsors</a>
 </p>
 
 ## Installation
@@ -38,3 +39,7 @@ $picker = EmojiPicker::view('reaction', onSelect: static function ($selection): 
 The select handler receives the native selection payload. Set searchable to false to hide search.
 
 </details>
+
+## Sponsors
+
+**Fully funded by [Layeron](https://layeron.dev).** · [Open Collective](https://opencollective.com/surfacephp) · [Become a sponsor](https://github.com/SurfacePHP/surface#sponsors)
