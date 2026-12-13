@@ -1,15 +1,40 @@
-# SurfacePHP EmojiPicker
+<p align="center">
+  <a href="https://github.com/SurfacePHP/surface"><img src="docs/banner.svg" alt="SurfacePHP Emoji Picker" width="100%"></a>
+</p>
 
-Native searchable emoji picker. Install `surfacephp/emoji-picker` from a private Composer repository
-and rebuild your native app. The package selects the NSH `emoji-picker`
-feature through Composer metadata. It requires a feature-aware SurfacePHP SDK.
+<p align="center"><strong>Let users search for an emoji and select it in a native picker.</strong></p>
+
+<p align="center">
+  <a href="#installation">Installation</a> ·
+  <a href="#usage">Usage</a> ·
+  <a href="src/EmojiPicker.php">PHP API</a> ·
+  <a href="https://github.com/SurfacePHP/surface/blob/main/docs/plugins.md">Plugin guide</a> ·
+  <a href="LICENSE">MIT</a>
+</p>
+
+## Installation
+
+```sh
+composer require surfacephp/emoji-picker
+```
+
+Rebuild with a SurfacePHP SDK that supports `emoji-picker`.
+
+## Usage
+
+Add the picker to your component tree and inspect the selection payload:
 
 ```php
 use Surface\EmojiPicker\EmojiPicker;
 
-EmojiPicker::view('emoji', onSelect: $onSelect);
+$picker = EmojiPicker::view('reaction', onSelect: static function ($selection): void {
+    print_r($selection);
+});
 ```
+
+<details>
+<summary>API notes and limitations</summary>
 
 The select handler receives the native selection payload. Set searchable to false to hide search.
 
-Use the returned node in your SurfacePHP component tree.
+</details>
