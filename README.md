@@ -5,6 +5,10 @@
 <p align="center"><strong>Let users search for an emoji and select it in a native picker.</strong></p>
 
 <p align="center">
+  <a href="https://packagist.org/packages/surfacephp/emoji-picker"><img alt="Packagist downloads" src="https://img.shields.io/packagist/dt/surfacephp/emoji-picker?style=flat-square&amp;logo=packagist"></a>
+</p>
+
+<p align="center">
   <a href="#installation">Installation</a> ·
   <a href="#usage">Usage</a> ·
   <a href="src/EmojiPicker.php">PHP API</a> ·
